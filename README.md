@@ -26,8 +26,6 @@ Stress is a common issue affecting people globally. Early detection of stress ca
 - Real-time stress prediction (rule-based or via API/ML model)
 - Visual indicators (like color-coded stress levels)
 - Mobile responsive design
-- Optional: Save past results for tracking
-
 ---
 
 ## 📷 Screenshots
